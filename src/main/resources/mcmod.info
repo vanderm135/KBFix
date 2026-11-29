@@ -1,6 +1,6 @@
 [
   {
-    "modid": "velocityannouncer",
+    "modid": "kbfix",
     "name": "KB Fix",
     "description": "Improves player knockback handling.",
     "version": "${version}",

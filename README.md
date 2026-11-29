@@ -14,6 +14,6 @@ Run:
 .\gradlew.bat build
 ```
 
-The server JAR is written to `build/libs/kbfix-1.0.2.jar`. Install only that file in the Forge server's `mods` folder, then fully restart the server.
+The server JAR is written to `build/libs/kbfix-1.0.3.jar`. Install only that file in the Forge server's `mods` folder, then fully restart the server.
 
 The two local Minecraft JARs are required only to work around the discontinued download URLs in legacy ForgeGradle; they must not be committed or uploaded.
